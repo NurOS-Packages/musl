@@ -1,0 +1,27 @@
+{
+    "name": "musl",
+    "version": "1.2.5",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "musl libc - lightweight, fast, simple, free C standard library implementation",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "MIT",
+    "tags": [
+        "musl",
+        "libc",
+        "system",
+        "c-library",
+        "lightweight",
+        "static-linking"
+    ],
+    "homepage": "https://musl.libc.org/",
+    "dependencies": [],
+    "conflicts": [
+        "glibc"
+    ],
+    "provides": [
+        "libc"
+    ],
+    "replaces": [],
+    "conf": []
+}
